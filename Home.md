@@ -2,7 +2,7 @@ This wiki contains a set of resources related to the hpc_pipeline, these resourc
 
 - TODO: [General principles]()
 - TODO: [The main loop]()
-- TODO: [The HPCJob class]()
+- [The HPCJob class](https://github.com/Scott-Lab-QBI/hpc_pipeline/wiki/HPCJob-class)
 - TODO: [example building a custom class]()
 - TODO: [the command server]()
 - TODO: [misc. technical notes]()
